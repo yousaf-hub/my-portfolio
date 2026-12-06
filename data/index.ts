@@ -167,16 +167,22 @@ export const workExperience = [
 export const socialMedia = [
   {
     id: 1,
-    name: "GitHub",
-    img: "/git.svg",
-    link: "https://github.com/yousaf-hub",
-  },
-  {
-    id: 2,
     name: "LinkedIn",
     img: "/link.svg",
     link: "https://www.linkedin.com/in/yousaf-iqbal-078654142",
   },
+  {
+    id: 2,
+    name: "Email",
+    img: "/mail.svg",
+    link: "mailto:yousafiqbal876@gmail.com",
+  },
+];
+
+export const highlights = [
+  "5+ years of experience",
+  "5,400+ hours tracked on remote projects (TopTracker)",
+  "20+ config-driven scanner pages built",
 ];
 
 export const services = [

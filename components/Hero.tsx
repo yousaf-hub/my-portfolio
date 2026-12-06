@@ -1,5 +1,6 @@
 import { FaLocationArrow } from "react-icons/fa6";
 
+import { highlights } from "@/data";
 import MagicButton from "./MagicButton";
 import { Spotlight } from "./ui/Spotlight";
 import { TextGenerateEffect } from "./ui/TextGenerateEffect";
@@ -61,6 +62,9 @@ const Hero = () => {
           </p>
           <p className="text-center text-white-200 mb-4 text-sm md:text-base">
             Available for full-time roles and freelance projects.
+          </p>
+          <p className="text-center text-purple mb-6 text-xs md:text-sm tracking-wide">
+            {highlights.join(" · ")}
           </p>
 
           <a href="#projects">

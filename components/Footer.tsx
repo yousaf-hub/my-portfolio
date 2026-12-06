@@ -57,8 +57,10 @@ const Footer = () => {
             <a
               key={info.id}
               href={info.link}
-              target="_blank"
-              rel="noopener noreferrer"
+              {...(info.link.startsWith("http") && {
+                target: "_blank",
+                rel: "noopener noreferrer",
+              })}
               aria-label={info.name}
               className="w-10 h-10 cursor-pointer flex justify-center items-center backdrop-filter backdrop-blur-lg saturate-180 bg-opacity-75 bg-black-200 rounded-lg border border-black-300"
             >
