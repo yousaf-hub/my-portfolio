@@ -56,11 +56,14 @@ const Hero = () => {
             className="text-center text-[40px] md:text-5xl lg:text-6xl"
           />
 
-          <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
+          <p className="text-center md:tracking-wider mb-2 text-sm md:text-lg lg:text-2xl">
             Hi! I&apos;m Yousaf, a Frontend Engineer based in Lahore, Pakistan.
           </p>
+          <p className="text-center text-white-200 mb-4 text-sm md:text-base">
+            Available for full-time roles and freelance projects.
+          </p>
 
-          <a href="#about">
+          <a href="#projects">
             <MagicButton
               title="Show my work"
               icon={<FaLocationArrow />}

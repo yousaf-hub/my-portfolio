@@ -1,4 +1,4 @@
-import { FaLocationArrow } from "react-icons/fa6";
+import { FaDownload, FaLocationArrow } from "react-icons/fa6";
 
 import { socialMedia } from "@/data";
 import MagicButton from "./MagicButton";
@@ -17,20 +17,35 @@ const Footer = () => {
 
       <div className="flex flex-col items-center">
         <h1 className="heading lg:max-w-[45vw]">
-          Looking for a <span className="text-purple">frontend engineer</span>{" "}
-          for your team?
+          Looking for a <span className="text-purple">frontend engineer</span>,
+          or need help building your product?
         </h1>
         <p className="text-white-200 md:mt-10 my-5 text-center">
-          I&apos;m open to remote roles and relocation. Let&apos;s talk about how
-          I can help your product.
+          I&apos;m open to remote roles and freelance projects.
         </p>
-        <a href="mailto:yousafiqbal876@gmail.com">
-          <MagicButton
-            title="Let's get in touch"
-            icon={<FaLocationArrow />}
-            position="right"
-          />
-        </a>
+        <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6 w-full md:w-auto">
+          <a
+            href="/Yousaf_Iqbal_Frontend_Engineer_CV.pdf"
+            download
+            className="w-full md:w-auto"
+          >
+            <MagicButton
+              title="Download CV"
+              icon={<FaDownload />}
+              position="right"
+            />
+          </a>
+          <a
+            href="mailto:yousafiqbal876@gmail.com?subject=Project%20inquiry"
+            className="w-full md:w-auto"
+          >
+            <MagicButton
+              title="Start a project"
+              icon={<FaLocationArrow />}
+              position="right"
+            />
+          </a>
+        </div>
       </div>
       <div className="flex mt-16 md:flex-row flex-col justify-between items-center">
         <p className="md:text-base text-sm md:font-normal font-light">

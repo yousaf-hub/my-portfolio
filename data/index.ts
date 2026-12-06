@@ -104,8 +104,8 @@ export const projects = [
   },
   {
     id: 4,
-    title: "BHK Inspection & Testing System",
-    des: "Vue 2 app for an electrical lamp company to manage product inspections, record test results and generate inspection and test reports.",
+    title: "Inspection & Testing System",
+    des: "Vue 2 app for an electrical services company to manage inspection forms, record test results and generate inspection and test reports.",
     img: "/project-bhk.svg",
     iconLists: ["/vue.svg"],
     link: "#contact",
@@ -151,31 +151,53 @@ export const workExperience = [
   {
     id: 3,
     title: "Frontend Developer - Awayr (2021-2022)",
-    desc: "Built a Vue 3 business suite and its metadata-driven UI engine, plus invoicing, payroll and calendar modules. Also built BHK, a Vue 2 inspection and testing system.",
+    desc: "Built a Vue 3 business suite and its metadata-driven UI engine, plus invoicing, payroll and calendar modules. Also built a Vue 2 inspection and testing system for an electrical services company.",
     className: "md:col-span-2",
     thumbnail: "/exp3.svg",
   },
   {
     id: 4,
-    title: "React Native Developer - MedCareAI",
+    title: "MedCareAI - Personal project (2025)",
     desc: "Built a cross-platform health app for iOS and Android with AI chat, barcode scanning and subscriptions.",
     className: "md:col-span-2",
     thumbnail: "/exp4.svg",
   },
 ];
 
-// TODO: replace the GitHub "#" link with your real profile URL
 export const socialMedia = [
   {
     id: 1,
     name: "GitHub",
     img: "/git.svg",
-    link: "#",
+    link: "https://github.com/yousaf-hub",
   },
   {
     id: 2,
     name: "LinkedIn",
     img: "/link.svg",
     link: "https://www.linkedin.com/in/yousaf-iqbal-078654142",
+  },
+];
+
+export const services = [
+  {
+    id: 1,
+    title: "Web apps & dashboards",
+    des: "Fast, responsive web apps and admin dashboards built with React, Next.js and TypeScript.",
+  },
+  {
+    id: 2,
+    title: "Data visualization & maps",
+    des: "Interactive charts, graphs and maps (Chart.js, Highcharts, Leaflet) that make complex data easy to read.",
+  },
+  {
+    id: 3,
+    title: "Mobile apps",
+    des: "Cross-platform iOS and Android apps with React Native, from the first screen to release.",
+  },
+  {
+    id: 4,
+    title: "Performance & improvements",
+    des: "Speeding up slow pages, cleaning up existing code and adding features to an app you already have.",
   },
 ];
