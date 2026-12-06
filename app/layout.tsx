@@ -7,8 +7,9 @@ import { ThemeProvider } from "./provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Adrian's Portfolio",
-  description: "Modern & Minimal JS Mastery Portfolio",
+  title: "Yousaf Iqbal | Frontend Engineer",
+  description:
+    "Frontend Engineer with 5+ years of experience building React, Next.js, TypeScript and React Native apps: SaaS platforms, data-heavy dashboards and mobile apps.",
 };
 
 export default function RootLayout({

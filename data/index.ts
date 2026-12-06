@@ -1,14 +1,14 @@
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
-  { name: "Testimonials", link: "#testimonials" },
+  { name: "Experience", link: "#experience" },
   { name: "Contact", link: "#contact" },
 ];
 
 export const gridItems = [
   {
     id: 1,
-    title: "I prioritize client collaboration, fostering open communication ",
+    title: "I work closely with designers and backend teams to ship clean, fast interfaces",
     description: "",
     className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
     imgClassName: "w-full h-full",
@@ -18,7 +18,7 @@ export const gridItems = [
   },
   {
     id: 2,
-    title: "I'm very flexible with time zone communications",
+    title: "Remote-first and flexible with time zone overlap",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-2",
     imgClassName: "",
@@ -29,7 +29,7 @@ export const gridItems = [
   {
     id: 3,
     title: "My tech stack",
-    description: "I constantly try to improve",
+    description: "React, Next.js, TypeScript, React Native and Node.js",
     className: "lg:col-span-2 md:col-span-3 md:row-span-2",
     imgClassName: "",
     titleClassName: "justify-center",
@@ -38,7 +38,7 @@ export const gridItems = [
   },
   {
     id: 4,
-    title: "Tech enthusiast with a passion for development.",
+    title: "5+ years building data-heavy web and mobile apps.",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
@@ -46,11 +46,10 @@ export const gridItems = [
     img: "/grid.svg",
     spareImg: "/b4.svg",
   },
-
   {
     id: 5,
-    title: "Currently building a JS Animation library",
-    description: "The Inside Scoop",
+    title: "Fast dashboards on very large datasets",
+    description: "What I do best",
     className: "md:col-span-3 md:row-span-2",
     imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
     titleClassName: "justify-center md:justify-start lg:justify-center",
@@ -59,7 +58,7 @@ export const gridItems = [
   },
   {
     id: 6,
-    title: "Do you want to start a project together?",
+    title: "Looking for a frontend engineer? Let's talk.",
     description: "",
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
@@ -72,146 +71,110 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
-    title: "3D Solar System Planets to Explore",
-    des: "Explore the wonders of our solar system with this captivating 3D simulation of the planets using Three.js.",
-    img: "/p1.svg",
-    iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
-    link: "/ui.earth.com",
+    title: "Attack Surface Management Platform",
+    des: "Multi-tenant cybersecurity SaaS. Risk-scored issues module, 20+ config-driven scanner pages, attack-surface graph, reports and secure sign-in (MFA, passkeys, SSO). Private project.",
+    img: "/project-asm.svg",
+    iconLists: ["/re.svg"],
+    link: "#contact",
   },
   {
     id: 2,
-    title: "Yoom - Video Conferencing App",
-    des: "Simplify your video conferencing experience with Yoom. Seamlessly connect with colleagues and friends.",
-    img: "/p2.svg",
-    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/stream.svg", "/c.svg"],
-    link: "/ui.yoom.com",
+    title: "Real-Time Logistics Visibility Platform",
+    des: "Air-freight tracking with a dashboard builder, KPI cards, live Excel export notifications and a Leaflet map with marker clustering. Private enterprise project.",
+    img: "/project-logistics.svg",
+    iconLists: ["/re.svg"],
+    link: "#contact",
   },
   {
     id: 3,
-    title: "AI Image SaaS - Canva Application",
-    des: "A REAL Software-as-a-Service app with AI features and a payments and credits system using the latest tech stack.",
-    img: "/p3.svg",
-    iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/c.svg"],
-    link: "/ui.aiimg.com",
-  },
-  {
-    id: 4,
-    title: "Animated Apple Iphone 3D Website",
-    des: "Recreated the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects..",
-    img: "/p4.svg",
-    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
-    link: "/ui.apple.com",
-  },
-];
-
-export const testimonials = [
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-];
-
-export const companies = [
-  {
-    id: 1,
-    name: "cloudinary",
-    img: "/cloud.svg",
-    nameImg: "/cloudName.svg",
-  },
-  {
-    id: 2,
-    name: "appwrite",
-    img: "/app.svg",
-    nameImg: "/appName.svg",
-  },
-  {
-    id: 3,
-    name: "HOSTINGER",
-    img: "/host.svg",
-    nameImg: "/hostName.svg",
-  },
-  {
-    id: 4,
-    name: "stream",
-    img: "/s.svg",
-    nameImg: "/streamName.svg",
+    title: "WizeFulfill Warehouse Management System",
+    des: "Warehouse management system for 3PLs and fulfillment operations, covering inventory, receiving, picking and shipping workflows. I contributed to the Angular frontend for about 6 months.",
+    img: "/project-wms.svg",
+    iconLists: ["/angular.svg"],
+    link: "#contact",
   },
   {
     id: 5,
-    name: "docker.",
-    img: "/dock.svg",
-    nameImg: "/dockerName.svg",
+    title: "EpicAI Business Suite",
+    des: "Vue 3 suite for accounting, invoicing, CRM and payroll with a windowed UI and a metadata-driven engine powering about 50 entities.",
+    img: "/project-epicai.svg",
+    iconLists: ["/vue.svg"],
+    link: "#contact",
+  },
+  {
+    id: 4,
+    title: "BHK Inspection & Testing System",
+    des: "Vue 2 app for an electrical lamp company to manage product inspections, record test results and generate inspection and test reports.",
+    img: "/project-bhk.svg",
+    iconLists: ["/vue.svg"],
+    link: "#contact",
+  },
+  {
+    id: 6,
+    title: "MedCareAI Mobile App",
+    des: "React Native health app with AI chat and voice input, medication reminders with barcode scanning, and a nearby providers map.",
+    img: "/project-medcare.svg",
+    iconLists: ["/re.svg"],
+    link: "#contact",
   },
 ];
+
+export const testimonials: {
+  quote: string;
+  name: string;
+  title: string;
+}[] = [];
+
+export const companies: {
+  id: number;
+  name: string;
+  img: string;
+  nameImg: string;
+}[] = [];
 
 export const workExperience = [
   {
     id: 1,
-    title: "Frontend Engineer Intern",
-    desc: "Assisted in the development of a web-based platform using React.js, enhancing interactivity.",
+    title: "Software Engineer - Armory Defense (2024-2026)",
+    desc: "Built the React frontend of a multi-tenant cybersecurity SaaS, including large-dataset performance, reports and secure auth flows, with Node.js API integration.",
     className: "md:col-span-2",
     thumbnail: "/exp1.svg",
   },
   {
     id: 2,
-    title: "Mobile App Dev - JSM Tech",
-    desc: "Designed and developed mobile app for both iOS & Android platforms using React Native.",
-    className: "md:col-span-2", // change to md:col-span-2
+    title: "Frontend Developer - Shispare (2022-2024)",
+    desc: "Built real-time logistics dashboards, led a map migration to Leaflet, and worked on WizeFulfill (Angular) and the Sellomate e-commerce platform.",
+    className: "md:col-span-2",
     thumbnail: "/exp2.svg",
   },
   {
     id: 3,
-    title: "Freelance App Dev Project",
-    desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
-    className: "md:col-span-2", // change to md:col-span-2
+    title: "Frontend Developer - Awayr (2021-2022)",
+    desc: "Built a Vue 3 business suite and its metadata-driven UI engine, plus invoicing, payroll and calendar modules. Also built BHK, a Vue 2 inspection and testing system.",
+    className: "md:col-span-2",
     thumbnail: "/exp3.svg",
   },
   {
     id: 4,
-    title: "Lead Frontend Developer",
-    desc: "Developed and maintained user-facing features using modern frontend technologies.",
+    title: "React Native Developer - MedCareAI",
+    desc: "Built a cross-platform health app for iOS and Android with AI chat, barcode scanning and subscriptions.",
     className: "md:col-span-2",
     thumbnail: "/exp4.svg",
   },
 ];
 
+// TODO: replace the GitHub "#" link with your real profile URL
 export const socialMedia = [
   {
     id: 1,
+    name: "GitHub",
     img: "/git.svg",
+    link: "#",
   },
   {
     id: 2,
-    img: "/twit.svg",
-  },
-  {
-    id: 3,
+    name: "LinkedIn",
     img: "/link.svg",
+    link: "https://www.linkedin.com/in/yousaf-iqbal-078654142",
   },
 ];
