@@ -112,28 +112,20 @@ const Card = ({
         )}
       </AnimatePresence>
 
-      <div className="relative z-20 px-10">
-        <div
-          // add this for making it center
-          // absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%]
-          className="text-center group-hover/canvas-card:-translate-y-4 absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] 
-        group-hover/canvas-card:opacity-0 transition duration-200 min-w-40 mx-auto flex items-center justify-center"
-        >
+      {/* Content is always visible; hover only reveals the canvas background */}
+      <div className="relative z-20 px-6 py-10 flex flex-col items-center text-center">
+        <div className="min-w-40 flex items-center justify-center transition duration-200 group-hover/canvas-card:-translate-y-2">
           {icon}
         </div>
         <h2
-          // change text-3xl, add text-center
-          className="dark:text-white text-center text-3xl opacity-0 group-hover/canvas-card:opacity-100
-         relative z-10 text-black mt-4  font-bold group-hover/canvas-card:text-white 
-         group-hover/canvas-card:-translate-y-2 transition duration-200"
+          className="text-white text-3xl font-bold mt-8 transition duration-200
+         group-hover/canvas-card:-translate-y-2"
         >
           {title}
         </h2>
-        {/* add this one for the description */}
         <p
-          className="text-sm opacity-0 group-hover/canvas-card:opacity-100
-         relative z-10 mt-4 group-hover/canvas-card:text-white text-center
-         group-hover/canvas-card:-translate-y-2 transition duration-200"
+          className="text-sm mt-4 leading-relaxed transition duration-200
+         group-hover/canvas-card:-translate-y-2"
           style={{ color: "#E4ECFF" }}
         >
           {des}

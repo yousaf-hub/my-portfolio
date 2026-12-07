@@ -54,7 +54,7 @@ export const BentoGridItem = ({
   spareImg?: string;
 }) => {
   const leftLists = ["React.js", "Next.js", "TypeScript"];
-  const rightLists = ["Vue.js", "React Native", "Node.js"];
+  const rightLists = ["Vue.js", "Angular", "React Native"];
 
   const [copied, setCopied] = useState(false);
 
@@ -181,7 +181,13 @@ export const BentoGridItem = ({
                   }`}
               >
                 {/* <img src="/confetti.gif" alt="confetti" /> */}
-                <Lottie options={defaultOptions} height={200} width={400} />
+                <Lottie
+                  options={defaultOptions}
+                  height={200}
+                  width={400}
+                  eventListeners={[]}
+                />
+
               </div>
 
               <MagicButton
