@@ -21,7 +21,7 @@ const Footer = () => {
           or need help building your product?
         </h1>
         <p className="text-white-200 md:mt-10 my-5 text-center">
-          I&apos;m open to remote roles and freelance projects.
+          I&apos;m open to remote full-time and contract roles.
         </p>
         <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6 w-full md:w-auto">
           <a

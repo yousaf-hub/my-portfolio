@@ -1,4 +1,4 @@
-import { FaLocationArrow } from "react-icons/fa6";
+import { FaDownload, FaLocationArrow } from "react-icons/fa6";
 
 import { highlights } from "@/data";
 import MagicButton from "./MagicButton";
@@ -43,8 +43,20 @@ const Hero = () => {
 
       <div className="flex justify-center relative my-20 z-10">
         <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center">
-          <p className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-80">
-            Frontend Engineer · React · Next.js · TypeScript
+          <a
+            href="#contact"
+            className="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-400/30
+              bg-emerald-400/10 px-4 py-1.5 text-xs md:text-sm text-emerald-200 hover:bg-emerald-400/20 transition-colors"
+          >
+            <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
+              <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 motion-safe:animate-ping" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400" />
+            </span>
+            Available now · Open to full-time &amp; contract roles
+          </a>
+
+          <p className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-80 md:max-w-xl">
+            Frontend Engineer · React · Vue · Next.js · TypeScript
           </p>
 
           {/**
@@ -57,23 +69,49 @@ const Hero = () => {
             className="text-center text-[40px] md:text-5xl lg:text-6xl"
           />
 
-          <p className="text-center md:tracking-wider mb-2 text-sm md:text-lg lg:text-2xl">
+          <p className="text-center md:tracking-wider mb-3 text-sm md:text-lg lg:text-2xl">
             Hi! I&apos;m Yousaf, a Frontend Engineer based in Lahore, Pakistan.
           </p>
-          <p className="text-center text-white-200 mb-4 text-sm md:text-base">
-            Available for full-time roles and freelance projects.
-          </p>
-          <p className="text-center text-purple mb-6 text-xs md:text-sm tracking-wide">
-            {highlights.join(" · ")}
+          <p className="text-center text-white-200 mb-8 text-sm md:text-base max-w-2xl">
+            I build React and Next.js frontends for security, logistics and SaaS
+            products: shared component systems, large-dataset tables and live
+            maps that stay fast as the product grows.
           </p>
 
-          <a href="#projects">
-            <MagicButton
-              title="Show my work"
-              icon={<FaLocationArrow />}
-              position="right"
-            />
-          </a>
+          <ul className="grid grid-cols-3 gap-3 md:gap-4 w-full max-w-2xl">
+            {highlights.map((item) => (
+              <li
+                key={item.label}
+                className="rounded-2xl border border-white/[0.1] bg-[#10132E]/70 px-3 py-3 md:py-4 text-center"
+              >
+                <span className="block text-xl md:text-3xl font-bold text-purple">
+                  {item.value}
+                </span>
+                <span className="block text-[11px] md:text-xs text-white-200 mt-1 leading-snug">
+                  {item.label}
+                </span>
+              </li>
+            ))}
+          </ul>
+
+          <div className="flex flex-col md:flex-row items-center gap-3 md:gap-5 w-full md:w-auto mt-6 md:mt-0">
+            <a href="#projects" className="w-full md:w-auto">
+              <MagicButton
+                title="See case studies"
+                icon={<FaLocationArrow />}
+                position="right"
+              />
+            </a>
+            <a
+              href="/Yousaf_Iqbal_Frontend_Engineer_CV.pdf"
+              download
+              className="inline-flex h-12 w-full md:w-60 md:mt-10 items-center justify-center gap-2 rounded-lg
+                border border-white/[0.2] text-sm font-medium text-white hover:border-purple hover:text-purple transition-colors"
+            >
+              <FaDownload aria-hidden="true" />
+              Download CV
+            </a>
+          </div>
         </div>
       </div>
     </div>

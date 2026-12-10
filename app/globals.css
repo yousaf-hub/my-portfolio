@@ -83,3 +83,13 @@
     @apply font-bold text-4xl md:text-5xl text-center;
   }
 }
+
+/* Hide the default disclosure marker on <summary> (we render our own) */
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Keep in-page anchor targets clear of the floating navbar */
+section[id] {
+  scroll-margin-top: 6rem;
+}

@@ -4,7 +4,7 @@ const Services = () => {
   return (
     <section id="services" className="w-full py-20">
       <h1 className="heading">
-        What I can <span className="text-purple">build for you</span>
+        How I can <span className="text-purple">help your team</span>
       </h1>
 
       <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
